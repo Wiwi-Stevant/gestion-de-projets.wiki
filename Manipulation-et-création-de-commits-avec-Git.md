@@ -32,3 +32,24 @@ apres le premier commit, les logs ressemblent à ça :
 ***
 
 ### maths.py
+cette étape est relativement semblable à celle du **README**. nous allons créé un fichier ***maths.py*** (`touch maths.py`) et y mettre le contenu présent dans les logs grace a `nano maths.py`.  
+**Attention**, quand on copie colle depuis le pdf, il remplace les tabs par un symple espace. il faut donc rajouter 3 espace avant les ligne concerné.
+```py
+def add(a, b):
+    """Compute the sum of two numbers"""
+    return a + b
+```
+
+apres avoir finit **maths.py**, on peut faire les :  
+```
+git add maths.py
+git status 
+git commit -m "feat (maths): addition function
+
+The addition [1] is a mathematic operation where two numbers are added together.
+
+Closes: #25
+
+[1]: https://en.wikipedia.org/wiki/Addition"
+```
+<img width="1904" height="713" alt="image" src="https://github.com/user-attachments/assets/ba067195-2a13-4ddf-9328-405068941f53" />

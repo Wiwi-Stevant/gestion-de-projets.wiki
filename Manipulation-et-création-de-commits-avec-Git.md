@@ -41,7 +41,7 @@ def add(a, b):
 ```
 
 apres avoir finit **maths.py**, on peut faire les :  
-```
+```sh
 git add maths.py
 git status 
 git commit -m "feat (maths): addition function
@@ -52,4 +52,4 @@ Closes: #25
 
 [1]: https://en.wikipedia.org/wiki/Addition"
 ```
-<img width="1904" height="713" alt="image" src="https://github.com/user-attachments/assets/ba067195-2a13-4ddf-9328-405068941f53" />
+<img width="1904" height="500" alt="image" src="https://github.com/user-attachments/assets/ba067195-2a13-4ddf-9328-405068941f53" />

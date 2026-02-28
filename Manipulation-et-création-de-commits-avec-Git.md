@@ -20,7 +20,7 @@ Il vous est également recommandé d’utiliser ces commandes de diagnostic :
 ***
   
 ## étapes :  
-### préparation de l'environnement Git :  
+### Préparation de l'environnement Git :  
 Tout d'abord, nous allons créer le dossier où nous allons travailler. J'ai appelé le dossier *tp1_git*, en faisant `mkdir tp1_git`. Une fois le dossier créé, nous pouvons ouvrir celui-ci avec `cd tp1_git`.
 ensuite, nous devons initialiser notre projet git grâce à la commande `git init`.
 <img width="993" height="327" alt="image" src="https://github.com/user-attachments/assets/016ecf1a-2dc3-4b92-9a68-c8b0741e0c96" />

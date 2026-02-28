@@ -27,7 +27,7 @@ ensuite, nous devons initialiser notre projet git grâce à la commande `git ini
 
 ***
 
-### premier commit :  
+### Premier commit :  
 Maintenant que tout est prêt, nous pouvons créer le fichier **README.md** avec la commande `touche README.md`. Après cela, nous pouvons écrire dedans grâce à un éditeur de texte (nano ou vim). pour ma part, je vais utiliser nano (`nano README.md`) et y écrire cela :  
 ```md
 teaching-git
@@ -47,7 +47,7 @@ Après le premier commit, les logs ressemblent à ça :
 
 ***
 
-### maths.py
+### Maths.py
 Cette étape est relativement semblable à celle du **README**. nous allons créer un fichier ***maths.py*** (`touch maths.py`) et y mettre le contenu présent dans les logs grâce à `nano maths.py`.  
 **Attention**, quand on copie-colle depuis le PDF, il remplace les tabs par un simple espace. Il faut donc rajouter 3 espaces avant les lignes concernées.
 ```py
@@ -72,7 +72,7 @@ Closes: #25
 
 ***
 
-### modification de maths.py : 
+### Modification de maths.py : 
 Pour modifier **maths.py**, c'est comme avant, `nano maths.py`. Et nous allons changer l'ancienne ligne de commentaires par la nouvelle et ajouter le code à la fin, en se référant aux logs fournis.
 ```diff
 def add(a, b):
@@ -99,7 +99,7 @@ To run the tests simply start maths.py right away instead of importing it. It ex
 
 ***
 
-### vérification : 
+### Vérification : 
 On peut maintenant tester de faire `git log -p` pour s'assurer que nous avons **les mêmes logs** que dans le PDF.
 <img width="926" height="730" alt="image" src="https://github.com/user-attachments/assets/bc47e166-0d07-4fe3-8aed-fe4cddf82ddd" />
 <img width="908" height="456" alt="image" src="https://github.com/user-attachments/assets/a4c46c65-fe71-41dc-a67f-3d79c0bec214" />

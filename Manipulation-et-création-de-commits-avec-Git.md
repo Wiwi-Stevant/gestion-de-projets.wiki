@@ -9,6 +9,7 @@ tout d'abord, nous allons créé le dossier ou nous allons travailler. j'ai appe
 ensuite, nous devons initialisé notre projet git grace a la commande `git init`
 <img width="993" height="327" alt="image" src="https://github.com/user-attachments/assets/016ecf1a-2dc3-4b92-9a68-c8b0741e0c96" />
 
+***
 
 ### premier commit :  
 maintenant que tout est prêt, nous pouvons créé le fichier **README.md** avec la commade `touche README.md`. apres cela, nous pouvons écrire dedans grace a un éditeur de texte (nano ou vim). pour ma part, je vais utiliser nano (`nano README.md`) et y écrire cela :  
@@ -28,3 +29,6 @@ et pour finaliser le commit, nous devons faire `git commit -m "doc (README): tit
 apres le premier commit, les logs ressemblent à ça :  
 <img width="981" height="421" alt="image" src="https://github.com/user-attachments/assets/7b236844-be18-42f9-ae75-65576074a3ed" />
 
+***
+
+### maths.py

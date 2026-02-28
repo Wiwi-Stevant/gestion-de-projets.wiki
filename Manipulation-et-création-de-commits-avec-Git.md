@@ -53,3 +53,20 @@ Closes: #25
 [1]: https://en.wikipedia.org/wiki/Addition"
 ```
 <img width="1904" height="500" alt="image" src="https://github.com/user-attachments/assets/ba067195-2a13-4ddf-9328-405068941f53" />
+
+***
+
+### modification de maths.py : 
+pour modifier **maths.py**, c'est comme avant, `nano maths.py`. et nous allons changer l'ancienne ligne de commentaires par la nouvelle et ajouter le code a la fin, en se référant au logs fourni.
+```diff
+def add(a, b):
+-    """Compute the sum of two numbers"""
++    """Compute the sum of two numbers"""
+   return a + b
++
++if __name__ == ’__main__’:
++    assert add(1,2)==3
++    assert add(1,0)==1
++    assert add(-2,1)==-1
++    print("ok")
+```

@@ -24,3 +24,7 @@ avant de commit, nous devons mettre les fichers dans "l'enveloppe" grace a ***gi
 il est conseilé de faire un `git status` pour verifier l'état du commit mais je l'ai oublier.  
 et pour finaliser le commit, nous devons faire `git commit -m "doc (README): title and summary"`.
 <img width="942" height="439" alt="image" src="https://github.com/user-attachments/assets/2b57ff11-1df0-4a23-9868-84d1d88f1e59" />
+
+apres le premier commit, les logs ressemblent à ça :  
+<img width="981" height="421" alt="image" src="https://github.com/user-attachments/assets/7b236844-be18-42f9-ae75-65576074a3ed" />
+

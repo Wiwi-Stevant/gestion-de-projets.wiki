@@ -1,5 +1,21 @@
 # Manipulation et création de commits avec Git
 ## Objectif :
+Cette séance a pour but de vous faire pratiquer les commandes Git fondamentales liées à
+l’initialisation d’un projet et à la gestion des fichiers.
+À l’issue de cet exercice, vous serez en mesure de créer des commits de manière structurée et
+d’analyser l’évolution de votre travail à travers l’historique.
+
+### Outils nécessaires : 
+Pour accomplir les tâches demandées, vous devrez mobiliser les commandes suivantes :
+— git init : pour initialiser votre dépôt.
+— git add : pour préparer vos fichiers.
+— git commit : pour enregistrer vos modifications.
+— git log : pour consulter votre historique.
+
+Il vous est également recommandé d’utiliser ces commandes de diagnostic :
+— git status : pour vérifier l’état de votre répertoire de travail.
+— git diff : pour visualiser les changements non indexés.
+— git show : pour examiner le détail d’un commit.
 
 ***
   

@@ -7,15 +7,15 @@ d’analyser l’évolution de votre travail à travers l’historique.
 
 ### Outils nécessaires : 
 Pour accomplir les tâches demandées, vous devrez mobiliser les commandes suivantes :
-— git init : pour initialiser votre dépôt.
-— git add : pour préparer vos fichiers.
-— git commit : pour enregistrer vos modifications.
-— git log : pour consulter votre historique.
+- git init : pour initialiser votre dépôt.
+- git add : pour préparer vos fichiers.
+- git commit : pour enregistrer vos modifications.
+- git log : pour consulter votre historique.
 
 Il vous est également recommandé d’utiliser ces commandes de diagnostic :
-— git status : pour vérifier l’état de votre répertoire de travail.
-— git diff : pour visualiser les changements non indexés.
-— git show : pour examiner le détail d’un commit.
+- git status : pour vérifier l’état de votre répertoire de travail.
+- git diff : pour visualiser les changements non indexés.
+- git show : pour examiner le détail d’un commit.
 
 ***
   

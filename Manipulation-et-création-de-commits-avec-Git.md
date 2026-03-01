@@ -28,7 +28,7 @@ ensuite, nous devons initialiser notre projet git grâce à la commande `git ini
 ***
 
 ### Premier commit :  
-Maintenant que tout est prêt, nous pouvons créer le fichier **README.md** avec la commande `touche README.md`. Après cela, nous pouvons écrire dedans grâce à un éditeur de texte (nano ou vim). pour ma part, je vais utiliser nano (`nano README.md`) et y écrire cela :  
+Maintenant que tout est prêt, nous pouvons créer le fichier **README.md** avec la commande `touch README.md`. Après cela, nous pouvons écrire dedans grâce à un éditeur de texte (nano ou vim). pour ma part, je vais utiliser nano (`nano README.md`) et y écrire cela :  
 ```md
 teaching-git
 ======

@@ -1,7 +1,7 @@
 # avant de commencer : 
 faut aller sur le git du prof : [lien ici](https://github.com/xavierdubruille/git-exercises)  
 ensuite faut faire un fork (faire une copie du repository)
-<img width="1587" height="717" alt="image" src="https://github.com/user-attachments/assets/8efab7eb-a900-454f-a5e8-29c4ddd75dd2" />
+<img width="1587" height="717" alt="image" src="https://github.com/user-attachments/assets/eb2aac0d-4bec-4ba8-933b-13e141ce0221" />
 
 ensuite, nous pouvons ouvrir wls pour avoir un terminal linux `wsl -d ubuntu` et cree un dossier de travail `mkdir devoir2` -> `cd devoir2`.  
 une fois dans le dossier, on peut cloner notre fork (si on a une clef ssh on prend par ssh sinon on peut faire via http) : 

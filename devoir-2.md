@@ -14,7 +14,7 @@ une fois le lien copier, on peux faire `git clone <le lien qu'on a copier>` dans
 ### mise en place : 
 on peux commencer par créé un dossier pour faire l'ex 1. ensuite, nous devons faire la branche **ex1-rebase/main** avec `git checkout -b ex1-rebase/main main`.  
 maintenant, on peux faire le fichier qui vas nous servir pour les commit (ex : menu.txt). on peut mtn faie le comit : 
-```sh
+```bash
 git add .
 git commit -m "ce qu'on veux"
 ```

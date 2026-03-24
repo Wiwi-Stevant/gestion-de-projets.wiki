@@ -96,3 +96,13 @@ git cherry-pick 7545bd5
 ```
 ensiute, on peut faire un `git log --oneline` pour voir si les cherry-pick ont bien mis les commits dans le main.
 <img width="862" height="152" alt="image" src="https://github.com/user-attachments/assets/38e9eb8a-8c3c-4a44-89c9-e8aeb3b49a1d" />
+
+## a faire : 
+n'oublier pas de commit les branche main a la fin de chaque ex et de les push.  
+Ex : 
+```sh
+#Exercice 3
+git switch ex3-merge/main
+git commit -m "ex 3" # parfois il n'y a pas besoin de commit car on l'a fait dans l'ex mais sa ne coute rien de le faire.
+git push
+```

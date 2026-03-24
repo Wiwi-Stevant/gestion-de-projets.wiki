@@ -14,6 +14,61 @@ une fois dans le dossier, on peut cloner notre fork (si on a une clef ssh on pre
 une fois le lien copier, on peux faire `git clone <le lien qu'on a copier>` dans notre dossier **devoir2**.
 
 ## Ex1 : 
-initier les branche main et feature avec `git switch ex1-rebase/main` et `git switch ex1-rebase/feature` ensuite faites `git rebase ex1-rebase/main`
+initier les branche main et feature avec `git switch ex1-rebase/main` puis `git switch ex1-rebase/feature` ensuite faites `git rebase ex1-rebase/main`
+
+***
 
 ## Ex2 : 
+d'abord on se rend sur la branche de l'ex 2 (`git switch ex2-interactive-rebase`). ensuite, on peux regarder l'hostorique des commit acutel (pas obligatoir) -> `git log --oneline`.  
+
+pour ensuiste les remettre bien comme il faut, nous allons nous rendre dans `git rebase -i --root`. dedans, nous voyons touts les commits a modifier : 
+```
+pick 805ccf9 root: point de depart commun # empty
+pick b61738e init: README
+pick 5bf9683 add: style.css
+pick 69665e4 WIP: page accueil en cours
+pick 8d12ecc WIP: encore en cours
+pick f9ca5f8 oops: corriger les fautes dans le titre
+pick 5030c8a add: page accueil FINAL
+pick b95d770 add: page accueil FINAL v2
+pick 25e1493 fix: mettre a jour le titre de la page
+```
+le premier truc a changer est de supprimer le commit root (il est en trop). on peux ensuite remplacer les **pick** (garder le commit) avec des **reword** (modifier le message) et **fixup** (fusionner et supprimer), pour obtenir ce resultats : 
+```
+pick b61738e init: README
+
+pick 5bf9683 add: style.css
+
+reword 69665e4 WIP: page accueil en cours
+fixup 8d12ecc WIP: encore en cours
+fixup f9ca5f8 oops: corriger les fautes dans le titre
+fixup 5030c8a add: page accueil FINAL
+fixup b95d770 add: page accueil FINAL v2
+fixup 25e1493 fix: mettre a jour le titre de la page
+```
+en ferment, il vas demander le nom du dernier commit. il faudra juste le remplacer par `feat: page d'accueil`
+<img width="1103" height="618" alt="Capture d’écran du 2026-03-24 00-58-34" src="https://github.com/user-attachments/assets/3b53e7e3-2799-4fc9-8a05-783a0357a3bd" />  
+
+et pour finir, on fait `git log --oneline` pour verifier qu'on ai bien plus que 3 commit.
+
+***
+
+## Ex3 : 
+on initialise les deux branche `git switch ex3-merge/feature` puis `git switch ex3-merge/main`.  
+ensuite on essaye le merge avec `git merge ex3-merge/feature`. normalement, il est censé nous retourné cette erreur : 
+```
+Fusion automatique de menu.html
+CONFLIT (contenu) : Conflit de fusion dans menu.html
+La fusion automatique a échoué ; réglez les conflits et validez le résultat.
+```
+pour plus de détail, on peut faire `git status` (pas obligatoir). ensuite, on vois que le conflict vient du fichier menu.html donc on vas dans le fichier (`nano menu.html`) et on supprime les **<<<<<<< HEAD**, **=======** et **>>>>>>> ex3-merge/feature**. on nous demande aussi de supprimer la ligne avec les pate a 15€.  
+et pour finir, on peux commit. 
+```
+git add .
+git commit -m "ex3"
+```
+et il est senser nous retourner `[ex3-merge/main ea9e705] Ex3`
+
+***
+
+## Ex4 : 

@@ -1,17 +1,31 @@
 # avant de commencer : 
-## faire un fork
+## A faire en fin d'ex : 
+n'oublier pas de commit les branche main a la fin de chaque ex et de les push.  
+Ex : 
+```sh
+#Exercice 3
+git switch ex3-merge/main
+git commit -m "ex 3" # parfois il n'y a pas besoin de commit car on l'a fait dans l'ex mais sa ne coute rien de le faire.
+git push
+```
+
+***
+## Fork
+### faire un fork
 faut aller sur le git du prof : [lien ici](https://github.com/xavierdubruille/git-exercises)  
 ensuite faut faire un fork (faire une copie du repository)
 <img width="1587" height="717" alt="image" src="https://github.com/user-attachments/assets/eb2aac0d-4bec-4ba8-933b-13e141ce0221" />
 **!!! Attention !!!**, penser bien a décocher *copy the main branch only*  
 <img width="1207" height="669" alt="image" src="https://github.com/user-attachments/assets/96d4b1a4-c877-4352-a637-49eea3d2d7fe" />
 
-## clone du fork
+### clone du fork
 ensuite, nous pouvons ouvrir wls pour avoir un terminal linux `wsl -d ubuntu` et cree un dossier de travail `mkdir devoir2` -> `cd devoir2`.  
 une fois dans le dossier, on peut cloner notre fork (si on a une clef ssh on prend par ssh sinon on peut faire via http) : 
 <img width="1587" height="717" alt="image" src="https://github.com/user-attachments/assets/6f1f9a54-b8ea-4aae-b989-26ffd71b733a" />
 
 une fois le lien copier, on peux faire `git clone <le lien qu'on a copier>` dans notre dossier **devoir2**.
+
+***
 
 ## Ex1 : 
 initier les branche main et feature avec `git switch ex1-rebase/main` puis `git switch ex1-rebase/feature` ensuite faites `git rebase ex1-rebase/main`
@@ -96,13 +110,3 @@ git cherry-pick 7545bd5
 ```
 ensiute, on peut faire un `git log --oneline` pour voir si les cherry-pick ont bien mis les commits dans le main.
 <img width="862" height="152" alt="image" src="https://github.com/user-attachments/assets/38e9eb8a-8c3c-4a44-89c9-e8aeb3b49a1d" />
-
-## a faire : 
-n'oublier pas de commit les branche main a la fin de chaque ex et de les push.  
-Ex : 
-```sh
-#Exercice 3
-git switch ex3-merge/main
-git commit -m "ex 3" # parfois il n'y a pas besoin de commit car on l'a fait dans l'ex mais sa ne coute rien de le faire.
-git push
-```

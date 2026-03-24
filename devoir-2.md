@@ -1,5 +1,4 @@
-# avant de commencer : 
-## A faire en fin d'ex : 
+# A faire en fin d'ex : 
 n'oublier pas de commit les branche main a la fin de chaque ex et de les push.  
 Ex : 
 ```sh
@@ -10,15 +9,15 @@ git push
 ```
 
 ***
-## Fork
-### faire un fork
+# Fork
+## faire un fork
 faut aller sur le git du prof : [lien ici](https://github.com/xavierdubruille/git-exercises)  
 ensuite faut faire un fork (faire une copie du repository)
 <img width="1587" height="717" alt="image" src="https://github.com/user-attachments/assets/eb2aac0d-4bec-4ba8-933b-13e141ce0221" />
 **!!! Attention !!!**, penser bien a décocher *copy the main branch only*  
 <img width="1207" height="669" alt="image" src="https://github.com/user-attachments/assets/96d4b1a4-c877-4352-a637-49eea3d2d7fe" />
 
-### clone du fork
+## clone du fork
 ensuite, nous pouvons ouvrir wls pour avoir un terminal linux `wsl -d ubuntu` et cree un dossier de travail `mkdir devoir2` -> `cd devoir2`.  
 une fois dans le dossier, on peut cloner notre fork (si on a une clef ssh on prend par ssh sinon on peut faire via http) : 
 <img width="1587" height="717" alt="image" src="https://github.com/user-attachments/assets/6f1f9a54-b8ea-4aae-b989-26ffd71b733a" />
@@ -27,12 +26,12 @@ une fois le lien copier, on peux faire `git clone <le lien qu'on a copier>` dans
 
 ***
 
-## Ex1 : 
+# Ex1 : 
 initier les branche main et feature avec `git switch ex1-rebase/main` puis `git switch ex1-rebase/feature` ensuite faites `git rebase ex1-rebase/main`
 
 ***
 
-## Ex2 : 
+# Ex2 : 
 d'abord on se rend sur la branche de l'ex 2 (`git switch ex2-interactive-rebase`). ensuite, on peux regarder l'hostorique des commit acutel (pas obligatoir) -> `git log --oneline`.  
 
 pour ensuiste les remettre bien comme il faut, nous allons nous rendre dans `git rebase -i --root`. dedans, nous voyons touts les commits a modifier : 
@@ -67,7 +66,7 @@ et pour finir, on fait `git log --oneline` pour verifier qu'on ai bien plus que 
 
 ***
 
-## Ex3 : 
+# Ex3 : 
 on initialise les deux branche `git switch ex3-merge/feature` puis `git switch ex3-merge/main`.  
 ensuite on essaye le merge avec `git merge ex3-merge/feature`. normalement, il est censé nous retourné cette erreur : 
 ```
@@ -85,7 +84,7 @@ et il est senser nous retourner `[ex3-merge/main ea9e705] Ex3`
 
 ***
 
-## Ex4 : 
+# Ex4 : 
 `git switch ex4-squash/main` puis `git switch ex4-squash/feature` puis `git rebase -i ex4-squash/main`. on est sensé avoir ceci : 
 <img width="1049" height="563" alt="image" src="https://github.com/user-attachments/assets/2814b517-52b4-4f4d-b7ae-37429e826132" />  
 on laisse juste le premier pick et on remplace tout les autres par des **squash** (laisse choisir le message final -> permet de renommer le commit)
@@ -99,7 +98,7 @@ et pour finit, on fait `git switch ex4-squash/main` puis `git merge ex4-squash/f
 
 ***
 
-## Ex5 : 
+# Ex5 : 
 `git switch ex5-cherrypick/main` puis `git switch ex5-cherrypick/feature`. ensuite, on peux faire `git log --oneline ex5-cherrypick/feature` pour voir les hach des commit a recuperer  
 <img width="1081" height="142" alt="image" src="https://github.com/user-attachments/assets/1c6ca6eb-8412-4c0a-b290-82eb81752bea" />
 

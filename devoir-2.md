@@ -72,7 +72,7 @@ et il est senser nous retourner `[ex3-merge/main ea9e705] Ex3`
 ***
 
 ## Ex4 : 
-`git switch ex4...main` puis `git switch ex4...feature` puis `git rebase -i ex4-squash/main`. on est sensé avoir ceci : 
+`git switch ex4-squash/main` puis `git switch ex4-squash/feature` puis `git rebase -i ex4-squash/main`. on est sensé avoir ceci : 
 <img width="1049" height="563" alt="image" src="https://github.com/user-attachments/assets/2814b517-52b4-4f4d-b7ae-37429e826132" />  
 on laisse juste le premier pick et on remplace tout les autres par des **squash** (laisse choisir le message final -> permet de renommer le commit)
 ```
@@ -86,3 +86,13 @@ et pour finit, on fait `git switch ex4-squash/main` puis `git merge ex4-squash/f
 ***
 
 ## Ex5 : 
+`git switch ex5-cherrypick/main` puis `git switch ex5-cherrypick/feature`. ensuite, on peux faire `git log --oneline ex5-cherrypick/feature` pour voir les hach des commit a recuperer  
+<img width="1081" height="142" alt="image" src="https://github.com/user-attachments/assets/1c6ca6eb-8412-4c0a-b290-82eb81752bea" />
+
+ensuite on peux retourner sur `git switch ex5-cherrypick/main` et faire un **cherry-pick** avec les haches qui nous interesse : 
+```
+git cherry-pick a9144ae
+git cherry-pick 7545bd5
+```
+ensiute, on peut faire un `git log --oneline` pour voir si les cherry-pick ont bien mis les commits dans le main.
+<img width="862" height="152" alt="image" src="https://github.com/user-attachments/assets/38e9eb8a-8c3c-4a44-89c9-e8aeb3b49a1d" />

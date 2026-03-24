@@ -72,3 +72,17 @@ et il est senser nous retourner `[ex3-merge/main ea9e705] Ex3`
 ***
 
 ## Ex4 : 
+`git switch ex4...main` puis `git switch ex4...feature` puis `git rebase -i ex4-squash/main`. on est sensé avoir ceci : 
+<img width="1049" height="563" alt="image" src="https://github.com/user-attachments/assets/2814b517-52b4-4f4d-b7ae-37429e826132" />  
+on laisse juste le premier pick et on remplace tout les autres par des **squash** (laisse choisir le message final -> permet de renommer le commit)
+```
+```
+ensuite quand on ferme, on supprime tout dans ce fichier pour ne laisser que `feat: ajouter le footer complet`.  
+<img width="1049" height="563" alt="image" src="https://github.com/user-attachments/assets/bd217a8b-2317-4207-8f13-9ccac2a37a61" />  
+ensuite on fait un `git log --oneline` pour s'assurer qu'il n'y ai bien plus qu'un commit dans la branche feature
+<img width="840" height="130" alt="image" src="https://github.com/user-attachments/assets/ed3d2068-8de0-4afd-84d8-af6e5050e630" />  
+et pour finit, on fait `git switch ex4-squash/main` puis `git merge ex4-squash/feature` et c'est good.
+
+***
+
+## Ex5 : 
